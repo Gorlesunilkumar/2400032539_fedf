@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Course Feedback Form</h2>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Course:</label>
+        <input type="text" placeholder="Enter course name" required>
+
+        <label>Rating:</label>
+        <select required>
+            <option value="">Select rating</option>
+            <option>1 - Poor</option>
+            <option>2 - Average</option>
+            <option>3 - Good</option>
+            <option>4 - Very Good</option>
+            <option>5 - Excellent</option>
+        </select>
+
+        <label>Comments:</label>
+        <textarea placeholder="Write your comments"></textarea>
+
+        <label>Upload File:</label>
+        <input type="file">
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
